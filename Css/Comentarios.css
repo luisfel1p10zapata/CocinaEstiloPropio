@@ -1,0 +1,207 @@
+:root {
+    --color--Letra:#c4f57e;
+    --color-primario:rgb(40, 39, 39);   /*Negro*/
+    --color-secundario: #2c3e50; /* Azul grisáceo oscuro */
+    --color-fondo:#aefae9;
+    --color-texto: #333;
+    --color-acento: #27ae60;     /* Verde fresco */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:cursive;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+}
+
+/* Encabezado */
+
+header {
+    background:var(--color-secundario); 
+    position: sticky; /* mantiene el header fijo al hacer scroll */
+    top: 0; 
+    z-index: 1000; /* asegura que quede por encima de otros elementos */
+}
+
+nav {
+    display: flex; /* coloca logo y menú en línea */
+    align-items: center;
+    justify-content:space-between; /* deja espacio entre logo y menú */
+    padding: -100px; 
+    text-align: center; 
+}
+
+nav h1 {
+    font-size: 50px;
+    color: white;
+
+}
+
+nav a {
+    text-decoration: none; 
+    margin-left: 5px;
+    margin-right: 40px;
+}
+
+nav ul {
+    display: flex; /* convierte la lista en horizontal */
+    list-style: none; 
+    gap: 45px;
+    align-items: center;
+}
+
+nav ul li {
+    font-size: 18px; 
+    color: #fff8e1; 
+    font-weight: bold; 
+    cursor: pointer; /* cambia a mano al pasar encima */
+    transition: color 0.3s, transform 0.2s; 
+}
+
+nav ul li:hover {
+    color:var(--color--Letra); 
+    transform: scale(1.1); /* aumenta un poco el tamaño */
+    border-bottom:var(--color-acento); 
+}
+/*Contenido Principal*/
+
+.Conjunto{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-content: center;
+}
+
+.Imgf{
+    margin-top: 8px;
+    
+}
+
+.Imgf img{
+    width: 550px;
+    height: 500px;
+}
+
+
+.Seccion{
+    text-align: center;
+    background-color: #ffffff;
+    border-radius: 1rem;
+    font-size: 20px;
+    color:var(--color-secundario);
+    padding: 20px;
+    margin: 20px;
+    overflow: hidden;
+    box-shadow: 0 0px 25px black;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Seccion:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.Formulario{
+    margin-top: 26px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Formulario:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.Formulario{
+    border-left: 10px solid var(--color-secundario) ;
+    border-radius: 1rem;
+}
+input{
+    padding: 17px;
+    border-radius: 25px;
+    background-color: transparent;
+    border: 2px solid black;
+    margin-bottom: 30px;
+    outline: none; /* Quita el enmarcado del borde al seleccionarlo*/
+    color:var(--color-secundario);
+    font-size: 16px;
+}
+
+textarea{
+    padding: 17px;
+    border-radius: 25px;
+    background-color: transparent;
+    border: 2px solid black;
+    margin-bottom: 30px;
+    outline: none; /* Quita el enmarcado del borde al seleccionarlo*/
+    color:var(--color-secundario);
+    font-size: 16px;
+    resize: none; /* Quita la opcion de modificar el tamaña*/
+}
+
+::placeholder{
+    font-family: cursive;
+    color: rgb(56, 54, 54);
+}
+
+form{
+    background-color:white;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    padding: 50px;
+    width: 450px;
+    box-shadow: 0 4px 25px black;
+    text-align: center;
+}
+
+form h2{
+    font-size: 30px;
+    color:var(--color-secundario);
+    margin-bottom: 35px;
+}
+
+.Boton{
+    background-color: var(--color-primario);
+    color: white;
+    border: 2px solid var(--color-primario);
+    font-family: cursive;
+    cursor: pointer; /*Permite al cursor colocar la manita*/
+    transition: 0.3s ease;/* Ease: La transición empieza lenta, acelera en el medio y vuelve a ser lenta al final.*/
+}
+
+.Boton:hover{
+    background-color: var(--color-acento);
+    color: white;
+    border: 2px solid var(--color-acento);
+    font-family: cursive;
+}
+/* Footer */
+.Redes img{
+    width: 40px;
+    height: 40px;
+    align-content: center;
+    margin: 10px;
+}
+footer {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 15px;
+    background: var(--color-secundario);
+    color: white;
+    margin-top: 2rem;
+}
+
+footer a{
+    text-decoration: none;
+    color: white;
+}

@@ -1,0 +1,185 @@
+
+:root {
+    --color--Letra:#c4f57e;
+    --color-primario:rgb(40, 39, 39);   /*Negro*/
+    --color-secundario: #2c3e50; /* Azul grisáceo oscuro */
+    --color-fondo: #aefae9;
+    --color-texto: #333;
+    --color-acento: #27ae60;     /* Verde fresco */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:cursive;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+}
+
+/* Encabezado */
+
+header {
+    background:var(--color-secundario); 
+    position: sticky; /* mantiene el header fijo al hacer scroll */
+    top: 0; 
+    z-index: 1000; /* asegura que quede por encima de otros elementos */
+}
+
+nav {
+    display: flex; /* coloca logo y menú en línea */
+    align-items: center;
+    justify-content:space-between; /* deja espacio entre logo y menú */
+    padding: -100px; 
+    text-align: center; 
+}
+
+nav h1 {
+    font-size: 50px;
+    color: white;
+
+}
+
+nav a {
+    text-decoration: none; 
+    margin-left: 5px;
+    margin-right: 40px;
+}
+
+nav ul {
+    display: flex; /* convierte la lista en horizontal */
+    list-style: none; 
+    gap: 45px;
+    align-items: center;
+}
+
+nav ul li {
+    font-size: 18px; 
+    color: #fff8e1; 
+    font-weight: bold; 
+    cursor: pointer; /* cambia a mano al pasar encima */
+    transition: color 0.3s, transform 0.2s; 
+}
+
+nav ul li:hover {
+    color:var(--color--Letra); 
+    transform: scale(1.1); /* aumenta un poco el tamaño */
+    border-bottom:var(--color-acento); 
+}
+
+/*Primera vista y barra de busqueda*/
+
+.Seccion{
+    text-align: center;
+    background-color: #ffffff;
+    border-radius: 1rem;
+    font-size: 20px;
+    color:var(--color-secundario);
+    padding: 20px;
+    margin: 20px;
+    overflow: hidden;
+    box-shadow: 0 0px 25px black;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Seccion:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+input{
+    padding: 17px;
+    border-radius: 25px;
+    background-color: transparent;
+    border: 2px solid black;
+    margin-top: 10px;
+    outline: none; /* Quita el enmarcado del borde al seleccionarlo*/
+    color:var(--color-secundario);
+    font-size: 16px;
+    width:50%;
+}
+
+button{
+    transform: translateY(10px);
+    background: none;
+    border-radius: 50px;
+    padding: 6px;
+    cursor: pointer;
+}
+
+/*Recetas*/
+.Flex-contenedor{
+    display: flex;
+    flex-wrap:wrap;
+    gap: 16px;
+    flex-direction: row;
+    align-content: center;
+    justify-content: center;
+}
+
+.Flex-contenedor .box {
+    box-sizing: border-box;
+    padding: 20px;
+    margin-top: 10px;
+    text-align: left;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 4px 25px black;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Flex-contenedor .box:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.box h2 {
+    color: var(--color-secundario);
+    font-size: x-large;
+}
+
+.box h3 {
+    margin-top: 15px;
+    color: #444;
+}
+
+ul {
+    margin-left: 20px;
+    list-style-type: circle;
+}
+
+.box { 
+    border-left: 10px solid;
+    
+}
+
+.Flex-contenedor .box img{
+    width: 280px;
+    height: 200px;
+}
+
+/* Footer */
+.Redes img{
+    width: 40px;
+    height: 40px;
+    align-content: center;
+    margin: 10px;
+}
+footer {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 15px;
+    background: var(--color-secundario);
+    color: white;
+    margin-top: 2rem;
+}
+
+footer a{
+    text-decoration: none;
+    color: white;
+}
